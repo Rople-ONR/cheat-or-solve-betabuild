@@ -1,0 +1,11 @@
+{
+  "project_id": "appgprj_6b11974bf7b48191b1a7953f15d734d4",
+  "deployment_id": "appgdep_6b11988813a08191993640a27d1d0bd5",
+  "version_id": "appgprj_6b11974bf7b48191b1a7953f15d734d4~appgver_1e697acea92c8191aaa9b6215e8c943b",
+  "commit_sha": "ca81ed6caa5b2fe6e3b02dba60fca6c06a9362d9",
+  "url": "https://cheat-or-solve-prototype-dec04.stoutspark128.chatgpt.site",
+  "status": "succeeded",
+  "access": "owner-only",
+  "checkout": ".site-publish/cheat-or-solve",
+  "notes": "Static deployment. The desk GLB is losslessly split into glTF and external buffers/textures in the deployment copy to keep each asset below 25 MiB. Original local assets are unchanged."
+}
